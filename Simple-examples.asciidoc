@@ -74,6 +74,9 @@ parse_error.h:43:15: error: incompatible types in assignment of
      ~~~~~~~~~~^~~~~~~
 ```
    
-Some complicated template magic has been implemented to show the ROW and COLUMN in the text where the error occured.
+Some complicated template magic has been implemented to show the row and column in the text where the error occured.
+
 gcc actually prints ROW = xxx and COL = xxx, which is great!
+
 If your IDE does background parsing, it will indicate that your HTML template is malformed as you type it.
+
