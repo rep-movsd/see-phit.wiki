@@ -65,7 +65,8 @@ Generates the following compile errors in gcc:
 $ g++  --std=c++17  -Wall main.cpp
 In file included from seephit.h:6:0,
                  from main.cpp:2:
-parse_error.h: In instantiation of 'constexpr spt::Error<ROW, COL, WHAT>::Error() [with int ROW = 4; int COL = 7; WHAT = spt::Mismatched_Close_Tag]':
+parse_error.h: In instantiation of 'constexpr spt::Error<ROW, COL, WHAT>::Error() 
+[with int ROW = 4; int COL = 7; WHAT = spt::Mismatched_Close_Tag]':
 main.cpp:14:3:   required from here
 parse_error.h:43:15: error: incompatible types in assignment of 'const int' to 'char [0]'
      SPTParser = fatal;
